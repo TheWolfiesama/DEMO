@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Wolfie | Voice Actor Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #9b59b6; /* Accent Color */
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #bbb;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .demos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .demo {
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+        }
+
+        .demo h3 {
+            font-size: 1.4rem;
+            color: #9b59b6;
+        }
+
+        .demo audio {
+            width: 100%;
+            border-radius: 5px;
+            background-color: #444;
+        }
+
+        .about {
+            background-color: #1a1a1a;
+            color: #bbb;
+            font-size: 1.1rem;
+        }
+
+        .services, .contact {
+            background-color: #222;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            text-align: center;
+            padding: 20px;
+            color: #bbb;
+        }
+
+        .contact form input, .contact form textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #333;
+            border: none;
+            border-radius: 5px;
+            color: white;
+        }
+
+        .contact form button {
+            padding: 10px 20px;
+            background-color: #9b59b6;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Mobile Friendly */
+        @media (max-width: 768px) {
+            .demos {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .demo {
+                width: 90%;
+            }
+
+            .contact form input, .contact form textarea {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Wolfie - Voice Actor</h1>
+    <p>Bringing characters and stories to life with the power of voice.</p>
+</header>
+
+<div class="section demos">
+    <div class="demo">
+        <h3>Commercial Demo</h3>
+        <audio controls>
+            <source src="your-commercial-demo-url.mp3" type="audio/mp3">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    <div class="demo">
+        <h3>Narration Demo</h3>
+        <audio controls>
+            <source src="your-narration-demo-url.mp3" type="audio/mp3">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    <div class="demo">
+        <h3>Character Demo</h3>
+        <audio controls>
+            <source src="your-character-demo-url.mp3" type="audio/mp3">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+</div>
+
+<div class="section about">
+    <h2>About Me</h2>
+    <p>Hi, I’m Wolfie! I'm a voice actor with a passion for storytelling. I specialize in commercials, character voices, and narration. With years of experience, I work from a professional home studio to deliver high-quality audio that brings your project to life.</p>
+</div>
+
+<div class="section services">
+    <h2>Services</h2>
+    <ul>
+        <li>Commercial Voiceover</li>
+        <li>Character Voices & Animation</li>
+        <li>Video Game Voices</li>
+        <li>Audio Book Narration</li>
+        <li>Prompt & Efficient Turnaround</li>
+    </ul>
+</div>
+
+<div class="section contact">
+    <h2>Contact</h2>
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2025 Wolfie - Voice Actor | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
